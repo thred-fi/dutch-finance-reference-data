@@ -1,0 +1,6 @@
+band_from_eur,band_to_eur,percent,note
+0,2500,15,minimum total EUR 40
+2500,5000,10,
+5000,10000,5,
+10000,200000,1,
+200000,,0.5,maximum total EUR 6775

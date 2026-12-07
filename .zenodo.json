@@ -1,0 +1,34 @@
+{
+  "title": "Dutch finance reference data: statutory commercial interest rates, collection-cost scale and VAT return deadlines",
+  "upload_type": "dataset",
+  "description": "<p>Sourced reference tables for Dutch bookkeeping and finance work: the statutory commercial interest rate (wettelijke handelsrente, art. 6:119a BW) per half-year since 2016, the scale for statutory collection costs (art. 6:96 BW, minimum EUR 40, maximum EUR 6,775), and the final dates of receipt for the Dutch VAT return (btw-aangifte) for 2026 and 2027.</p><p>Sources: Rijksoverheid, Belastingdienst, Burgerlijk Wetboek. 2027 VAT dates are derived from the published rule and marked as such.</p><p>Compiled and maintained by <a href=\"https://thredfi.com/\">Thred</a>. Online calculator: <a href=\"https://thredfi.com/nl/tools/wettelijke-handelsrente-berekenen/\">wettelijke handelsrente berekenen</a>.</p>",
+  "creators": [
+    {
+      "name": "Tutika, Manoj",
+      "affiliation": "Thred (Sunday Technologies B.V.)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Netherlands",
+    "VAT",
+    "btw",
+    "statutory interest",
+    "wettelijke rente",
+    "accounting",
+    "open data"
+  ],
+  "language": "nld",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/thred-fi/dutch-finance-reference-data",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://thredfi.com/nl/tools/wettelijke-handelsrente-berekenen/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
